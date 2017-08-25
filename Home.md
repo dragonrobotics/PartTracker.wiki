@@ -19,3 +19,8 @@ It is intended to:
  - [ ] CSV import / export
  - [ ] Automatic inventory level alerts
  - [ ] Descriptions / pictures for inventory items (possibly?)
+
+## Design
+The application, at its core, uses the MERN (Mongo / Express / React / Node) stack. Naturally, both the front- and back-ends are primarily implemented using a combination of Javascript and JSX.
+
+The application backend implements a [RESTful API](https://en.wikipedia.org/wiki/Representational_state_transfer) using [Express](https://github.com/expressjs/express) and interacts with the database using [Monk](https://github.com/Automattic/monk). The frontend heavily uses [React](https://github.com/facebook/react) and fetches data from the backend API; everything is rendered on the client side.
