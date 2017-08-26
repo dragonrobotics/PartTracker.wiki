@@ -175,11 +175,7 @@ Status: 204 No Content
 ```
 
 ## Inventory and Item Types
+TODO: see [`inventory.js`](../tree/master/api/inventory.js)
 
-## Reservations 
-
-The `.js` files within `api/` itself implement the HTTP API routes and endpoints:
- * [`inventory.js`](../tree/master/api/inventory.js) implements the `/api/inventory/` collection and associated endpoints.
- * [`reservations.js`](../tree/master/api/reservations.js) implements the `/api/reservations/` collection and associated endpoints.
- * [`users.js`](../tree/master/api/users.js) implements:
-   * the `/api/user` route and its endpoints, which provides 
+## Reservations
+TODO: see [`reservations.js`](../tree/master/api/reservations.js)
