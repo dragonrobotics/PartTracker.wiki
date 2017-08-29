@@ -205,10 +205,24 @@ This method returns an Item object.
 POST /api/inventory
 ```
 
+#### Parameters
+
+| Parameters | Type    | Description
+| ---------- | ------- | -----------
+| `name`     | string  | Name of item type
+| `count`    | integer | Initial total inventory count
+
 ### Update an item's info:
 ```
 PUT /api/inventory/:item_id
 ```
+
+#### Parameters
+
+| Parameters | Type    | Description
+| ---------- | ------- | -----------
+| `name`     | string  | Name of item type
+| `count`    | integer | Initial total inventory count
 
 ### Delete an item:
 ```
