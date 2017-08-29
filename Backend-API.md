@@ -177,5 +177,39 @@ Status: 204 No Content
 ## Inventory and Item Types
 TODO: see [`inventory.js`](../tree/master/api/inventory.js)
 
+### Get inventory item information
+Get information on all items:
+```
+GET /api/inventory
+```
+
+Get information on a specific item:
+```
+GET /api/inventory/:item_id
+```
+
+#### Response
+This method returns an Item object.
+
+### Create a new item:
+```
+POST /api/inventory
+```
+
+### Update an item's info:
+```
+PUT /api/inventory/:item_id
+```
+
+### Delete an item:
+```
+DELETE /api/inventory/:item_id
+```
+
+### Get an item type's reservations:
+```
+GET /api/inventory/:item_id/reservations
+```
+
 ## Reservations
 TODO: see [`reservations.js`](../tree/master/api/reservations.js)
