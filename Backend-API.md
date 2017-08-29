@@ -59,7 +59,10 @@ POST /api/users/:uid/password
 ```
 
 #### Parameters
- * `password`: the new password for the user.
+
+| Parameter  | Type   | Description
+| ---------- | ------ | ------------
+| `password` | string | The new password for the user.
 
 #### Response
 ```
@@ -109,11 +112,14 @@ POST /api/users
 ```
 
 #### Parameters
- * `username` [string]: The name to use for authentication / login.
- * `realname` [string]: A real-world identifier to associate with this user.
- * `password` [string]: The user's password for authentication.
- * `admin` [boolean]: Whether or not this user should have administrator privileges.
- * `disabled` [boolean]: Whether or not authentication should be disabled for this user.
+
+| Parameter  |   Type  | Description
+| ---------- | ------- | ------------
+| `username` | string  | The name to use for authentication / login.
+| `realname` | string  | A real-world identifier to associate with this user.
+| `password` | string  | The user's password for authentication.
+| `admin`    | boolean | Whether or not this user should have administrator privileges.
+| `disabled` | boolean | Whether or not authentication should be disabled for this user.
 
 #### Example Response
 ```json
@@ -138,11 +144,14 @@ PUT /api/users/:uid
 ```
 
 #### Parameters
- * `uid` [string, in URL]: The user ID
- * `username` [string]: The name to use for authentication / login.
- * `realname` [string]: A real-world identifier to associate with this user.
- * `admin` [boolean]: Whether or not this user should have administrator privileges.
- * `disabled` [boolean]: Whether or not authentication should be disabled for this user.
+
+| Parameter  | Type    | Description
+| ---------- | ------- | ---
+| `:uid`     | string  | The user ID
+| `username` | string  | The name to use for authentication / login.
+| `realname` | string  | A real-world identifier to associate with this user.
+| `admin`    | boolean | Whether or not this user should have administrator privileges.
+| `disabled` | boolean | Whether or not authentication should be disabled for this user.
 
 #### Example Response
 ```json
