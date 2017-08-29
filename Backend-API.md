@@ -236,3 +236,34 @@ GET /api/inventory/:item_id/reservations
 
 ## Reservations
 TODO: see [`reservations.js`](../tree/master/api/reservations.js)
+
+### Get reservation info
+Get info on all reservations:
+```
+GET /api/reservations
+```
+
+Get info on a single reservation:
+```
+GET /api/reservations/:reservation_id
+```
+
+### Create and Update reservations
+Create a new reservation:
+```
+POST /api/reservations
+```
+
+Update a reservation:
+```
+PUT /api/reservations/:reservation_id
+```
+
+#### Parameters
+
+| Parameters  | Type    | Description
+| ----------- | ------- | -----------
+| `part`      | Item ID | ID of item to reserve.
+| `count`     | integer | Number of units of item to reserve.
+| `requester` | User ID | ID of user making reservation.
+| `username`  | string  | Name of user making reservation; `requester` parameter takes priority over this if present.
