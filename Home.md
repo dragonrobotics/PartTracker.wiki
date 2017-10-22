@@ -13,10 +13,10 @@ It is intended to:
  - [X] Basic Reservations API & UI
  - [X] Users and Authentication support
  - [X] HTTPS support (w/ Let's Encrypt)
- - [ ] Inventory Requests
+ - [X] Inventory Requests
  - [ ] Item Tagging
  - [ ] Reports and Summaries
- - [ ] CSV import / export
+ - [X] CSV import / export
  - [ ] Automatic inventory level alerts
  - [ ] Descriptions / pictures for inventory items (possibly?)
 
